@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Спатриум — СПА-программы</title>
+<meta name="description" content="СПА-программы салона Спатриум, Пенза">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="ambient" aria-hidden="true"></canvas>
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+<section class="screen is-active" id="home">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-img"></div><div class="hero-img"></div></div>
+  <div class="home-inner">
+    <header class="top">
+      <div class="brand"><span class="brand-name">СПАТРИУМ</span><span class="brand-sub">СПА-салон · Пенза</span></div>
+      <div class="top-right"><span class="clock" data-clock></span><button class="chip" type="button" data-fullscreen>Во весь экран</button></div>
+    </header>
+    <div class="hero-text">
+      <h1 class="reveal">Выберите своё время для отдыха</h1>
+      <p class="reveal" style="--d:.25s">Коснитесь раздела, чтобы посмотреть программы, состав, длительность и стоимость</p>
+    </div>
+    <nav class="doors" id="doors" aria-label="Разделы"></nav>
+    <button class="strip" type="button" id="strip" hidden></button>
+    <footer class="info" id="info"></footer>
+  </div>
+</section>
+
+<!-- ЭКРАН РАЗДЕЛА -->
+<section class="screen" id="cat" aria-hidden="true">
+  <div class="cat-banner" aria-hidden="true"><div class="cat-banner-img" id="catBannerImg"></div></div>
+  <div class="cat-inner">
+    <header class="top">
+      <button class="back" type="button" id="back"><span aria-hidden="true">←</span> Все разделы</button>
+      <nav class="tabs" id="tabs" aria-label="Разделы"></nav>
+    </header>
+    <div class="cat-head">
+      <h1 id="catTitle"></h1>
+      <p id="catLead"></p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ПОДРОБНО О ПРОГРАММЕ -->
+<div class="detail" id="detail" hidden>
+  <div class="detail-backdrop" data-close></div>
+  <article class="detail-card" id="detailCard"></article>
+</div>
+
+<!-- СЛАЙД-ШОУ -->
+<div class="saver" id="saver" hidden>
+  <div class="saver-stage" id="saverStage"></div>
+  <div class="saver-top"><span class="brand-name">СПАТРИУМ</span><span class="clock" data-clock></span></div>
+  <div class="saver-bottom">
+    <div class="saver-progress"><i id="saverBar"></i></div>
+    <div class="saver-hint">Коснитесь экрана, чтобы выбрать программу</div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
